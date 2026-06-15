@@ -1,10 +1,5 @@
-```
-![Project Logo](logo.png)
-                                                                                                                                                               
-  A Lightweight In-Memory Database Server (Built With Zero Cap Energy)
-```
-
----
+![Project Logo](logo.png)               
+A Lightweight In-Memory Database Server
 
 ##  What's This Project Even About?
 
