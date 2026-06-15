@@ -1,22 +1,14 @@
 ```
- __       __  ______  __    __  ______  _______   ________  _______   ______   ______  
-/  \     /  |/      |/  \  /  |/      |/       \ /        |/       \ /      | /      \ 
-$$  \   /$$ |$$$$$$/ $$  \ $$ |$$$$$$/ $$$$$$$  |$$$$$$$$/ $$$$$$$  |$$$$$$/ /$$$$$$  |
-$$$  \ /$$$ |  $$ |  $$$  \$$ |  $$ |  $$ |__$$ |$$ |__    $$ |  $$ |  $$ |  $$ \__$$/ 
-$$$$  /$$$$ |  $$ |  $$$$  $$ |  $$ |  $$    $$< $$    |   $$ |  $$ |  $$ |  $$      \ 
-$$ $$ $$/$$ |  $$ |  $$ $$ $$ |  $$ |  $$$$$$$  |$$$$$/    $$ |  $$ |  $$ |   $$$$$$  |
-$$ |$$$/ $$ | _$$ |_ $$ |$$$$ | _$$ |_ $$ |  $$ |$$ |_____ $$ |__$$ | _$$ |_ /  \__$$ |
-$$ | $/  $$ |/ $$   |$$ | $$$ |/ $$   |$$ |  $$ |$$       |$$    $$/ / $$   |$$    $$/ 
-$$/      $$/ $$$$$$/ $$/   $$/ $$$$$$/ $$/   $$/ $$$$$$$$/ $$$$$$$/  $$$$$$/  $$$$$$/  
+![Project Logo](logo.png)
                                                                                                                                                                
-  A Lightweight In-Memory Database Server (Built With Zero Cap Energy 🚀)
+  A Lightweight In-Memory Database Server (Built With Zero Cap Energy)
 ```
 
 ---
 
 ##  What's This Project Even About?
 
-**MiniRedis** is a lightweight, in-memory key-value database server that's lowkey just Redis's cooler younger sibling. Built from scratch in Python using gevent, it's giving **minimalist energy** while handling multiple clients simultaneously. No cap. 💯
+**MiniRedis** is a lightweight, in-memory key-value database server that's lowkey just Redis's cooler younger sibling. Built from scratch in Python using gevent, it's giving **minimalist energy** while handling multiple clients simultaneously. 
 
 ### Why You Should Care:
 -  **Lightning Fast** - Everything lives in RAM (goodbye disk bottlenecks, bestie)
@@ -64,7 +56,7 @@ python3
 1
 >>> c.get('mood')
 b'absolutely slaying'
->>> print("We're cooked! ✨")
+>>> print("We're cooked!")
 ```
 
 ---
@@ -249,7 +241,7 @@ print(f"Cart: {cart}")
 MiniRedis/
 ├── redis.py              # Main server code (all-in-one vibes)
 ├── requirements.txt      # Dependencies (just gevent, bestie)
-├── README.md            # You are here 👈
+├── README.md            # You are here 
 ├── tests/               # Unit tests (coming soon era)
 │   └── test_redis.py
 └── redis_venv/          # Virtual environment (don't commit this)
@@ -265,7 +257,7 @@ MiniRedis/
 - ❌ **No disk backup** - It's all in RAM, no cap
 - ❌ **No replication** - Solo cup energy only
 
-These are next on the roadmap tho! 🚀
+These are next on the roadmap tho! 
 
 ---
 
@@ -273,7 +265,7 @@ These are next on the roadmap tho! 🚀
 
 On a modern machine:
 - **SET operation**: ~0.1ms ⚡
-- **GET operation**: ~0.05ms 🚀
+- **GET operation**: ~0.05ms 
 - **Concurrent clients**: Up to 64 (configurable)
 - **Data throughput**: Limited by network speed
 
@@ -302,7 +294,7 @@ On a modern machine:
 
 ---
 
-## 🎯 Quick Command Cheat Sheet
+## Quick Command Cheat Sheet
 
 ```python
 from redis import Client
@@ -324,5 +316,3 @@ c.dbsize()                  # Count keys
 ```
 
 ---
-
-**v1.0.0** - Gen Z Certified ✨
